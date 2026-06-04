@@ -1,0 +1,6 @@
+{
+  "name": "Winter's Hollow Denmark",
+  "description": "Atmosphere-driven restaurant and cocktail bar located in the scenic region of Denmark, Western Australia. Premium dining experience, signature cocktails, and intimate gatherings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
